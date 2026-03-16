@@ -1,0 +1,105 @@
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding:0 ;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #1a3c5e;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1.5rem;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* SECCIONES */
+section {
+    padding: 3rem 2rem;
+}
+
+#inicio {
+    background-color: #f0f4f8;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    min-height: 300px;
+}
+
+#servicios {
+    background-color: white;
+}
+
+#servicios ul {
+    margin-top: 1rem;
+    padding-left: 2rem;
+}
+
+/* FORMULARIO */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+from input, form textarea {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+form button {
+    background-color: #1a3c5e;
+    color: white;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1a3c5e;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+footer a {
+    color: #a8c8e8;
+    text-decoration: none;
+}
+
+/* RESPONSIVO (moviles) */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav a {
+        display: block;
+        margin: 0.5rem 0;
+    }
+}
